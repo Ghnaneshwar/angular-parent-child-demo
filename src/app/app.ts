@@ -1,11 +1,10 @@
-import { Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
+import { ParentComponent } from './components/parent/parent';
 
 @Component({
   selector: 'app-root',
-  imports: [],
-  templateUrl: './app.html',
-  styleUrl: './app.scss'
+  standalone: true,
+  imports: [ParentComponent],
+  template: `<app-parent></app-parent>`
 })
-export class App {
-  protected readonly title = signal('angular-parent-child-demo');
-}
+export class AppComponent { }
